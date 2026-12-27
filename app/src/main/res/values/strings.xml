@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart X Pro Bridge</string>
+    <string name="accessibility_description">Permite que a rodinha de foco, o slider de zoom e o botão gravar do gimbal SMART_Xpro controlem a câmera original da Samsung.</string>
+</resources>
